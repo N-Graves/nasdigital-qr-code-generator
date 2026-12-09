@@ -1,5 +1,7 @@
 # nasdigital-qr-code-generator
 
+[![CI](https://github.com/N-Graves/nasdigital-qr-code-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/nasdigital-qr-code-generator/actions/workflows/ci.yml)
+
 Type a link, get a QR code, download it as an SVG a printer will be happy with — or as a PNG. Also
 does WiFi join codes. Everything happens in the browser and the text never leaves your device.
 
