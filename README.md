@@ -6,6 +6,21 @@ does WiFi join codes. Everything happens in the browser and the text never leave
 Built for [nasdigital.co.uk](https://nasdigital.co.uk) as a drop-in artefact: one IIFE, one
 stylesheet, and a demo page.
 
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/nasdigital-qr-code-generator.git
+cd nasdigital-qr-code-generator
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4182/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## The one that makes it different: it never sees your link
 
 A QR code is a link, and a link says something — where your shop is, what your WiFi password is,
@@ -106,6 +121,16 @@ library that decides whether a printed code scans, reading the author's own sour
 than saving a dependency line. See [THIRD-PARTY.md](THIRD-PARTY.md) for the two marked additions and
 why the licence notice had to be moved into the bundle's banner.
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+
 ## Testing
 
 ```bash
@@ -126,6 +151,10 @@ symmetric fixture cannot catch it.
 [`@nasdigitaluk/withnate-tool-core`](https://github.com/N-Graves/withnate-tool-core) for `mount` and
 `copyText`, and the colour maths is lifted from `withnate-contrast-checker` rather than re-derived —
 the sRGB linearisation threshold is a classic thing to get subtly wrong by hand.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
