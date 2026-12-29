@@ -66,7 +66,7 @@ export const renderSvg = (grid: Grid, opts: SvgOptions): string => {
 
   return [
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${span} ${span}"`,
-    ` width="${px}" height="${px}" shape-rendering="crispEdges" role="img">`,
+    ` width="${px}" height="${px}" shape-rendering="crispEdges" role="img" aria-label="QR code">`,
     `<rect width="${span}" height="${span}" fill="${opts.background}"/>`,
     `<path d="${path}" fill="${opts.foreground}"/>`,
     `</svg>`,

@@ -10,6 +10,14 @@ const asymmetric: Grid = {
   get: (x, y) => (x === 0 && y === 0) || (x === 1 && y === 0) || (x === 0 && y === 2),
 };
 
+describe("renderSvg", () => {
+  // The name never includes the contents: a WiFi code holds a password.
+  it("names the picture for screen readers", () => {
+    const svg = renderSvg(asymmetric, { foreground: "#000000", background: "#ffffff", scale: 4 });
+    expect(svg).toContain('role="img" aria-label="QR code"');
+  });
+});
+
 describe("gridToRects", () => {
   // getModule(x, y) is column-then-row and it is very easy to read backwards.
   // A transposed code renders beautifully and will not scan, so this is the
