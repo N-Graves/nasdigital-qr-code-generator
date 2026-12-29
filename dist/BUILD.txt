@@ -1,5 +1,5 @@
 nasdigital-qr-code-generator v0.1.0
-js   51780 bytes
+js   51801 bytes
 css  3750 bytes
 
 Drop both into the site's assets directory and reference them from the
